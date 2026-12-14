@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.sambuilder.webapp'
+    namespace 'com.samtest.app'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.sambuilder.webapp"
+        applicationId "com.samtest.app"
         minSdk 21
         targetSdk 34
         versionCode 1

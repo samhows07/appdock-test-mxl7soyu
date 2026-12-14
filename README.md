@@ -1,4 +1,4 @@
-# Sam Builder — Android app project
+# Sam Test — Android app project
 
 This is a complete Android Studio project that shows https://sambuilder.unaux.com inside a full screen WebView.
 
@@ -18,6 +18,6 @@ This is a complete Android Studio project that shows https://sambuilder.unaux.co
 ## Change the app
 
 - App name: `app/src/main/res/values/strings.xml`
-- Start address: `START_URL` in `app/src/main/java/com/sambuilder/webapp/MainActivity.java`
+- Start address: `START_URL` in `app/src/main/java/com/samtest/app/MainActivity.java`
 
-- Package name: `applicationId` in `app/build.gradle`
+- Package name: com.samtest.app (`applicationId` in `app/build.gradle`)

@@ -1,4 +1,4 @@
-package com.sambuilder.webapp;
+package com.samtest.app;
 
 import android.app.Activity;
 import android.os.Bundle;
